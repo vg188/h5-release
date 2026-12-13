@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "version": "0.2.1",
-  "tag": "v0.2.1",
+  "version": "0.3.0",
+  "tag": "v0.3.0",
   "publishedAt": "2026-12-13",
   "repository": "https://github.com/vg188/buct-pan",
   "homepage": "https://h.yourba.top/buct-pan/",
   "asset": {
     "file": "buct-pan.zip",
-    "bytes": 68987,
-    "sha256": "789a5c4f81a4b56851d8fff6871b4a062df474bb02999e6134ad506ec358f9c8"
+    "bytes": 97239,
+    "sha256": "442681a7fa5b35d5024c37fc93740f4743f393ddb922046b8200082ea0b26c23"
   }
 }
